@@ -33,7 +33,7 @@
                 <td>{{ $u->name }}</td>
                 <td>{{ $u->email }}</td>
                 <td>
-                  @if($u->role === 'Admin')
+                  @if($u->role === 'admin')
                     <span class="badge badge-admin">Admin</span>
                   @else
                     <span class="badge badge-staff">Staff</span>
